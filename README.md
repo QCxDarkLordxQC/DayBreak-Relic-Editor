@@ -11,7 +11,7 @@ A standalone, offline relic editor designed specifically for DayBreak, allowing 
 
 No installation required. Simply open the HTML file in your web browser.
 
-IT IS ESPECIALLY MADE FOR THE 2.1.9Hotfix-1.
+IT IS ESPECIALLY MADE FOR THE VERSION 2.1.9Hotfix-1.
 
 ## 📂 1. Import Your Save
 
