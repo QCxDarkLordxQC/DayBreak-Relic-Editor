@@ -5,8 +5,6 @@ ________________________________________________________________________________
 
 # 🌙 DayBreak Relic Editor – User Guide
 
-**Version 0.5.7 | Elden Ring Nightreign – DayBreak Mod**
-
 A standalone, offline relic editor designed specifically for DayBreak, allowing you to create, customize, validate, and manage relics directly within your save file.
 
 No installation required. Simply open the HTML file in your web browser.
