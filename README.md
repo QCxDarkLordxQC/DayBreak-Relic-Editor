@@ -1,6 +1,8 @@
 This project is made with AI for the time that actually a real coder will do one.
 
 If needed, I'll make updates if necessary.
+
+I personally tested myself, don't find any issue. if you find one please add it in the issues section.
 _________________________________________________________________________________
 
 # 🌙 DayBreak Relic Editor – User Guide
