@@ -3,6 +3,9 @@ This project is made with AI for the time that actually a real coder will do one
 If needed, I'll make updates if necessary.
 
 I personally tested myself, don't find any issue. if you find any, please add it in the issues section.
+
+# Found a save Editor compatible with ((`NR0000.db2`) save file : [Elden Ring Save Manager](https://www.nexusmods.com/eldenring/mods/9271)
+
 _________________________________________________________________________________
 
 # 🌙 DayBreak Relic Editor – User Guide
