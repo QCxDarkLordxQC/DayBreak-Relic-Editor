@@ -4,7 +4,7 @@ If needed, I'll make updates if necessary.
 
 I personally tested myself, don't find any issue. if you find any, please add it in the issues section.
 
-# Found a save Editor compatible with ((`NR0000.db2`) save file : [Elden Ring Save Manager](https://www.nexusmods.com/eldenring/mods/9271)
+# Found a save Editor compatible with (`NR0000.db2`) save file : [Elden Ring Save Manager](https://www.nexusmods.com/eldenring/mods/9271)
 
 _________________________________________________________________________________
 
